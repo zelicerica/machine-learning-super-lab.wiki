@@ -1,0 +1,13 @@
+[Wiki home](https://github.com/zelicerica/machine-learning-super-lab/wiki/Home)
+
+- [Run safely in a VM](https://github.com/zelicerica/machine-learning-super-lab/wiki/Running-in-a-VM)
+- [Getting started](https://github.com/zelicerica/machine-learning-super-lab/wiki/Getting-Started)
+- [Windows setup](https://github.com/zelicerica/machine-learning-super-lab/wiki/Windows-Setup)
+- [macOS setup](https://github.com/zelicerica/machine-learning-super-lab/wiki/macOS-Setup)
+- [Linux setup](https://github.com/zelicerica/machine-learning-super-lab/wiki/Linux-Setup)
+- [First experiment](https://github.com/zelicerica/machine-learning-super-lab/wiki/First-Experiment)
+- [Learning paths](https://github.com/zelicerica/machine-learning-super-lab/wiki/Learning-Paths)
+- [Updates and backups](https://github.com/zelicerica/machine-learning-super-lab/wiki/Updates-and-Backups)
+- [Troubleshooting](https://github.com/zelicerica/machine-learning-super-lab/wiki/Troubleshooting)
+- [Development and verification](https://github.com/zelicerica/machine-learning-super-lab/wiki/Development-and-Verification)
+- [Release notes](https://github.com/zelicerica/machine-learning-super-lab/wiki/Release-Notes)
